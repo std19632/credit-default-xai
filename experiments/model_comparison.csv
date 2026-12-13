@@ -1,0 +1,5 @@
+,cv_roc_auc,test_roc_auc,test_pr_auc,test_accuracy,test_precision,test_recall,test_f1
+LogisticRegression,0.7248,0.7164,0.5021,0.6856,0.3741,0.6252,0.4681
+RandomForest,0.7862,0.7729,0.5484,0.7709,0.4854,0.5882,0.5319
+XGBoost,0.7859,0.7747,0.5582,0.7572,0.4638,0.6229,0.5317
+LightGBM,0.7877,0.7781,0.5587,0.7535,0.4587,0.6327,0.5319

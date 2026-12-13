@@ -1,0 +1,81 @@
+{
+  "selected": "LightGBM",
+  "models": {
+    "LogisticRegression": {
+      "cv_roc_auc_mean": 0.7248368859530095,
+      "cv_roc_auc_std": 0.010168007795441216,
+      "best_params": {
+        "clf__C": 70.72114131472235
+      },
+      "test": {
+        "roc_auc": 0.7163646358808888,
+        "pr_auc": 0.5020974894389331,
+        "accuracy": 0.685633238778575,
+        "precision": 0.3740974729241877,
+        "recall": 0.6251885369532428,
+        "f1": 0.46809712027103334
+      }
+    },
+    "RandomForest": {
+      "cv_roc_auc_mean": 0.786199583611852,
+      "cv_roc_auc_std": 0.0074410995625864606,
+      "best_params": {
+        "max_depth": 14,
+        "max_features": 0.5671117368334277,
+        "min_samples_leaf": 46,
+        "n_estimators": 387
+      },
+      "test": {
+        "roc_auc": 0.7728528440599427,
+        "pr_auc": 0.5483589209387552,
+        "accuracy": 0.7708993826130486,
+        "precision": 0.48537647790914745,
+        "recall": 0.5882352941176471,
+        "f1": 0.5318786225707467
+      }
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.7859115761910793,
+      "cv_roc_auc_std": 0.008320873226719835,
+      "best_params": {
+        "colsample_bytree": 0.9609371175115584,
+        "learning_rate": 0.01303561122512888,
+        "max_depth": 5,
+        "min_child_weight": 8,
+        "n_estimators": 412,
+        "reg_lambda": 0.14656553886225335,
+        "subsample": 0.7085396127095583
+      },
+      "test": {
+        "roc_auc": 0.7747088847241358,
+        "pr_auc": 0.5581924314364528,
+        "accuracy": 0.7572167528783581,
+        "precision": 0.46378439079169004,
+        "recall": 0.6229260935143288,
+        "f1": 0.5317026070164146
+      }
+    },
+    "LightGBM": {
+      "cv_roc_auc_mean": 0.78768674272211,
+      "cv_roc_auc_std": 0.008214067216855343,
+      "best_params": {
+        "colsample_bytree": 0.7252496259847715,
+        "learning_rate": 0.010405384007798954,
+        "min_child_samples": 108,
+        "n_estimators": 515,
+        "num_leaves": 21,
+        "reg_lambda": 2.6619018884890564,
+        "subsample": 0.7218455076693483,
+        "subsample_freq": 1
+      },
+      "test": {
+        "roc_auc": 0.7780891377829832,
+        "pr_auc": 0.5586639492050685,
+        "accuracy": 0.7535458034373436,
+        "precision": 0.45872061235647893,
+        "recall": 0.6327300150829562,
+        "f1": 0.5318541996830428
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+[ 1/30] p=0.271  R2=0.155  agree=0.67  shap_err=8.51e-10
+[ 2/30] p=0.354  R2=0.213  agree=0.33  shap_err=5.77e-09
+[ 3/30] p=0.522  R2=0.107  agree=0.67  shap_err=8.31e-09
+[ 4/30] p=0.256  R2=0.099  agree=0.67  shap_err=1.29e-09
+[ 5/30] p=0.632  R2=0.449  agree=0.67  shap_err=6.05e-09
+[ 6/30] p=0.223  R2=0.138  agree=0.33  shap_err=8.43e-09
+[ 7/30] p=0.318  R2=0.156  agree=0.67  shap_err=7.98e-09
+[ 8/30] p=0.563  R2=0.157  agree=0.67  shap_err=1.17e-08
+[ 9/30] p=0.081  R2=0.153  agree=0.67  shap_err=9.29e-09
+[10/30] p=0.285  R2=0.151  agree=0.67  shap_err=6.14e-09
+[11/30] p=0.285  R2=0.089  agree=0.67  shap_err=7.52e-09
+[12/30] p=0.852  R2=0.550  agree=0.67  shap_err=2.01e-09
+[13/30] p=0.512  R2=0.209  agree=0.67  shap_err=1.20e-09
+[14/30] p=0.768  R2=0.559  agree=0.33  shap_err=1.84e-08
+[15/30] p=0.259  R2=0.127  agree=1.00  shap_err=3.69e-09
+[16/30] p=0.309  R2=0.137  agree=0.33  shap_err=1.88e-09
+[17/30] p=0.237  R2=0.102  agree=0.67  shap_err=1.12e-09
+[18/30] p=0.298  R2=0.136  agree=0.33  shap_err=2.98e-09
+[19/30] p=0.077  R2=0.214  agree=1.00  shap_err=5.13e-09
+[20/30] p=0.225  R2=0.106  agree=1.00  shap_err=1.96e-09
+[21/30] p=0.380  R2=0.198  agree=1.00  shap_err=1.80e-09
+[22/30] p=0.369  R2=0.470  agree=0.67  shap_err=8.52e-09
+[23/30] p=0.889  R2=0.584  agree=0.33  shap_err=4.77e-09
+[24/30] p=0.339  R2=0.143  agree=0.67  shap_err=1.12e-08
+[25/30] p=0.800  R2=0.618  agree=0.33  shap_err=7.77e-09
+[26/30] p=0.907  R2=0.598  agree=0.67  shap_err=6.44e-09
+[27/30] p=0.355  R2=0.451  agree=0.67  shap_err=1.43e-08
+[28/30] p=0.256  R2=0.185  agree=0.67  shap_err=3.78e-09
+[29/30] p=0.378  R2=0.140  agree=0.33  shap_err=2.99e-09
+[30/30] p=0.276  R2=0.118  agree=0.67  shap_err=4.98e-09
+
+Summary statistics:
+                          mean  median     std     min     max
+lime_fidelity_r2       0.2503  0.1554  0.1805  0.0889  0.6185
+shap_abs_error         0.0000  0.0000  0.0000  0.0000  0.0000
+top3_agreement         0.6222  0.6667  0.2096  0.3333  1.0000
+directional_agreement  1.0000  1.0000  0.0000  1.0000  1.0000
+
+Representative cases:
+                                  test_index  ...                    top3_shap
+1_high_fidelity_strong_agreement       5382  ...   LIMIT_BAL, PAY_AMT2, PAY_0
+2_low_fidelity                         3850  ...  BILL_AMT1, PAY_0, LIMIT_BAL
+3_disagreement                         5435  ...  LIMIT_BAL, PAY_0, BILL_AMT1
+
+[3 rows x 6 columns]
+
+Seed stability on test index 5382:
+ seed  fidelity_r2                                            top5
+    0     0.228698     PAY_0, LIMIT_BAL, PAY_AMT2, PAY_AMT1, PAY_3
+    1     0.227431     PAY_0, LIMIT_BAL, PAY_AMT2, PAY_AMT1, PAY_2
+    2     0.215588     PAY_0, LIMIT_BAL, PAY_AMT2, PAY_AMT1, PAY_2
+    3     0.218072     PAY_0, LIMIT_BAL, PAY_AMT2, PAY_AMT1, PAY_2
+    4     0.234682 PAY_0, LIMIT_BAL, PAY_AMT2, PAY_AMT1, BILL_AMT2
+Mean pairwise Jaccard of top-3 sets: 1.000
+Weight std across seeds (top features):
+ w_BILL_AMT4    0.0144
+w_PAY_4        0.0140
+w_PAY_AMT5     0.0110
+w_BILL_AMT3    0.0098
+w_PAY_AMT3     0.0096
+dtype: float64

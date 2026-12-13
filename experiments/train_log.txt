@@ -1,0 +1,29 @@
+Data: (29965, 23), default rate = 0.221
+LogisticRegression best CV ROC-AUC = 0.7248  (4s)  {'clf__C': np.float64(70.72114131472235)}
+RandomForest       best CV ROC-AUC = 0.7862  (519s)  {'max_depth': 14, 'max_features': np.float64(0.5671117368334277), 'min_samples_leaf': 46, 'n_estimators': 387}
+XGBoost            best CV ROC-AUC = 0.7859  (47s)  {'colsample_bytree': np.float64(0.9609371175115584), 'learning_rate': np.float64(0.01303561122512888), 'max_depth': 5, 'min_child_weight': 8, 'n_estimators': 412, 'reg_lambda': np.float64(0.14656553886225335), 'subsample': np.float64(0.7085396127095583)}
+LightGBM           best CV ROC-AUC = 0.7877  (87s)  {'colsample_bytree': np.float64(0.7252496259847715), 'learning_rate': np.float64(0.010405384007798954), 'min_child_samples': 108, 'n_estimators': 515, 'num_leaves': 21, 'reg_lambda': np.float64(2.6619018884890564), 'subsample': np.float64(0.7218455076693483), 'subsample_freq': 1}
+
+Selected black-box model: LightGBM
+                    cv_roc_auc  test_roc_auc  ...  test_recall  test_f1
+LogisticRegression      0.7248        0.7164  ...       0.6252   0.4681
+RandomForest            0.7862        0.7729  ...       0.5882   0.5319
+XGBoost                 0.7859        0.7747  ...       0.6229   0.5317
+LightGBM                0.7877        0.7781  ...       0.6327   0.5319
+
+[4 rows x 7 columns]
+
+Confusion matrix (best, thr=0.5):
+ [[3677  990]
+ [ 487  839]]
+              precision    recall  f1-score   support
+
+           0       0.88      0.79      0.83      4667
+           1       0.46      0.63      0.53      1326
+
+    accuracy                           0.75      5993
+   macro avg       0.67      0.71      0.68      5993
+weighted avg       0.79      0.75      0.77      5993
+
+
+Artifacts saved to /home/claude/run/credit-default-xai/artifacts
