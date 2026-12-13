@@ -17,7 +17,7 @@ src/explain.py                LIME/SHAP helpers shared by app and evaluation
 src/evaluate_explanations.py  30-observation evaluation + case selection + seed stability
 artifacts/                    model.joblib, metadata.joblib, background.joblib, lime_training.joblib, test_set.csv
 experiments/                  cv_results.csv, model_comparison.csv, summary.json, explanation_*.csv
-data/                         put the raw dataset here (not committed)
+data/                         the raw UCI dataset (.xls) + source/licence note
 ```
 
 ## Reproduce
@@ -25,7 +25,7 @@ Use Python 3.12 or 3.13.
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-# put "default of credit card clients.xls" in data/  (or skip: the code downloads via ucimlrepo)
+# the dataset is already in data/
 python src/eda.py
 python src/train.py                     # ~10-20 min; --quick for a smoke test
 python src/evaluate_explanations.py
